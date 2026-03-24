@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-primary": "#a9c7ff",
+              "on-primary-fixed": "#001b3d",
+              "on-tertiary-fixed": "#351000",
+              "tertiary-fixed": "#ffdbcc",
+              "on-error-container": "#93000a",
+              "background": "#f8f9fa",
+              "on-surface": "#191c1d",
+              "on-secondary": "#ffffff",
+              "surface-dim": "#d9dadb",
+              "on-tertiary": "#ffffff",
+              "surface-container-low": "#f3f4f5",
+              "error-container": "#ffdad6",
+              "on-background": "#191c1d",
+              "tertiary-fixed-dim": "#ffb695",
+              "surface-container-lowest": "#ffffff",
+              "on-primary-fixed-variant": "#00468c",
+              "on-secondary-fixed-variant": "#004e5f",
+              "surface-tint": "#005db6",
+              "on-primary": "#ffffff",
+              "primary-container": "#2e74cf",
+              "secondary-fixed": "#b3ebff",
+              "surface-container-highest": "#e1e3e4",
+              "outline": "#717786",
+              "tertiary": "#9e3d00",
+              "on-error": "#ffffff",
+              "on-secondary-container": "#006277",
+              "on-surface-variant": "#414754",
+              "surface-container-high": "#e7e8e9",
+              "inverse-on-surface": "#f0f1f2",
+              "secondary": "#00677d",
+              "surface-container": "#edeeef",
+              "primary-fixed-dim": "#a9c7ff",
+              "error": "#ba1a1a",
+              "on-tertiary-fixed-variant": "#7c2e00",
+              "primary-fixed": "#d6e3ff",
+              "on-primary-container": "#fefcff",
+              "on-secondary-fixed": "#001f27",
+              "inverse-surface": "#2e3132",
+              "primary": "#005bb2",
+              "surface": "#f8f9fa",
+              "on-tertiary-container": "#fffbff",
+              "surface-variant": "#e1e3e4",
+              "surface-bright": "#f8f9fa",
+              "tertiary-container": "#c64f00",
+              "secondary-fixed-dim": "#70d3f2",
+              "outline-variant": "#c1c6d7",
+              "secondary-container": "#7cdffe"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            -webkit-backdrop-filter: blur(12px);
+            backdrop-filter: blur(12px);
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface-variant antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-sm dark:shadow-none flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-blue-600 dark:text-blue-400" data-icon="clean_hands">clean_hands</span>
+<span class="text-xl font-extrabold text-slate-900 dark:text-slate-50 tracking-tighter font-headline">Luminous Standard</span>
+</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-blue-700 dark:text-blue-300 font-semibold font-headline text-sm tracking-tight hover:text-blue-600 dark:hover:text-blue-400 transition-colors" href="#">Home</a>
+<a class="text-slate-500 dark:text-slate-400 font-headline text-sm tracking-tight hover:text-blue-600 dark:hover:text-blue-400 transition-colors" href="#">Services</a>
+<a class="text-slate-500 dark:text-slate-400 font-headline text-sm tracking-tight hover:text-blue-600 dark:hover:text-blue-400 transition-colors" href="#">About</a>
+<a class="text-slate-500 dark:text-slate-400 font-headline text-sm tracking-tight hover:text-blue-600 dark:hover:text-blue-400 transition-colors" href="#">Contact</a>
+</nav>
+<button class="bg-primary text-on-primary rounded-full px-6 py-2 font-bold text-sm tracking-tight scale-95 active:opacity-80 transition-all hover:bg-primary-container">
+            Quote
+        </button>
+</header>
+<main class="pt-16 pb-24 md:pb-12">
+<!-- Hero Section -->
+<section class="relative min-h-[751px] flex items-center px-6 py-12 md:px-12 bg-surface">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="z-10 order-2 lg:order-1">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed text-xs font-bold mb-6">
+<span class="material-symbols-outlined text-[16px]" data-icon="sparkles" style="font-variation-settings: 'FILL' 1;">colors_spark</span>
+                        PRISTINE CARE GUARANTEED
+                    </div>
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold text-on-surface leading-[1.1] tracking-tighter mb-8">
+                        ✨ Professional <br/>Cleaning Services ✨
+                    </h1>
+<p class="text-lg md:text-xl text-on-surface-variant leading-relaxed mb-10 max-w-xl">
+                        Shop owner, artisan, business owner, or manager of professional premises? I am a self-employed professional offering cleaning services tailored to your needs.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-primary text-on-primary rounded-full px-8 py-4 font-bold text-lg shadow-lg hover:bg-primary-container transition-all flex items-center justify-center gap-2 group">
+                            Get a Free Quote
+                            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="bg-secondary-fixed text-on-secondary-fixed rounded-full px-8 py-4 font-bold text-lg hover:bg-secondary-container transition-all text-center">
+                            Our Services
+                        </button>
+</div>
+</div>
+<div class="relative order-1 lg:order-2 h-[400px] lg:h-[600px]">
+<div class="absolute inset-0 bg-primary/5 rounded-[3rem] rotate-3 transform"></div>
+<img class="absolute inset-0 w-full h-full object-cover rounded-[3rem] shadow-2xl -rotate-2 transform transition-transform hover:rotate-0 duration-700" data-alt="Modern bright living room with minimalist furniture, large windows, and a pristine white rug in soft natural daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCon2Fu5D0FPLcm6WnOG9TCzaIfAMTB4jdSarKGcvo_seW2WvqmYpg5MzNr1-EvQ4AEE8b3ez83lKLj6RkgQfarwzET0fiQ0XeRD_1ZWWrq98QYfMpNzph5XkNFTI3OAlcaMZScGpbDl6nrJV1zIsg8FjASAOgMHn0-h8D9tzpw1dA_Bm4S0TR6rwAWzd18WC5koQzQKSmPynEiicdVc_PK0N8jnP0K3SdHdCuwRHLF0w-byOn75wg6wZgcknObuEfX2QNGEYT1_Sw"/>
+<div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl flex items-center gap-4 border border-slate-50">
+<div class="w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-blue-600" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div>
+<p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Trust Score</p>
+<p class="text-lg font-extrabold text-on-surface">100% Satisfaction</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Features Bar (Tonal Shift) -->
+<section class="bg-surface-container-low py-16 px-6">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-12">
+<div class="flex items-start gap-4">
+<div class="w-14 h-14 bg-white rounded-2xl shadow-sm flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="precision_manufacturing">precision_manufacturing</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-on-surface text-lg">Professional Equipment</h3>
+<p class="text-sm text-on-surface-variant max-w-[240px]">High-grade tools and eco-friendly products for a superior finish.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-14 h-14 bg-white rounded-2xl shadow-sm flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="shutter_speed">shutter_speed</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-on-surface text-lg">Careful and Efficient</h3>
+<p class="text-sm text-on-surface-variant max-w-[240px]">Meticulous attention to detail without disrupting your workflow.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-14 h-14 bg-white rounded-2xl shadow-sm flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="calendar_month">calendar_month</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-on-surface text-lg">Tailored Schedule</h3>
+<p class="text-sm text-on-surface-variant max-w-[240px]">Flexible bookings for regular maintenance or one-time needs.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Grid (Asymmetric Layout) -->
+<section class="py-24 px-6 max-w-7xl mx-auto">
+<div class="mb-16">
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold text-on-surface tracking-tight mb-4">Our Expertise</h2>
+<div class="w-24 h-1.5 bg-primary rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="group bg-surface-container-lowest p-8 rounded-[2rem] hover:shadow-xl transition-all duration-500 border border-transparent hover:border-outline-variant/10">
+<div class="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="restaurant">restaurant</span>
+</div>
+<h3 class="font-headline font-bold text-2xl text-on-surface mb-3">Restaurant Maintenance</h3>
+<p class="text-on-surface-variant leading-relaxed">Health-code compliant cleaning for kitchens and inviting dining areas.</p>
+</div>
+<!-- Card 2 -->
+<div class="group bg-surface-container-lowest p-8 rounded-[2rem] hover:shadow-xl transition-all duration-500 border border-transparent hover:border-outline-variant/10">
+<div class="w-14 h-14 rounded-2xl bg-secondary-container flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-on-secondary-container text-3xl" data-icon="apartment">apartment</span>
+</div>
+<h3 class="font-headline font-bold text-2xl text-on-surface mb-3">Office Cleaning</h3>
+<p class="text-on-surface-variant leading-relaxed">Productivity-boosting sanitization for desks, meeting rooms, and common areas.</p>
+</div>
+<!-- Card 3 -->
+<div class="group bg-surface-container-lowest p-8 rounded-[2rem] hover:shadow-xl transition-all duration-500 border border-transparent hover:border-outline-variant/10">
+<div class="w-14 h-14 rounded-2xl bg-tertiary-fixed flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-on-tertiary-fixed text-3xl" data-icon="home_work">home_work</span>
+</div>
+<h3 class="font-headline font-bold text-2xl text-on-surface mb-3">Airbnb / Private Homes</h3>
+<p class="text-on-surface-variant leading-relaxed">Five-star hotel standards for residential properties and short-term rentals.</p>
+</div>
+<!-- Card 4 -->
+<div class="group bg-surface-container-lowest p-8 rounded-[2rem] hover:shadow-xl transition-all duration-500 border border-transparent hover:border-outline-variant/10">
+<div class="w-14 h-14 rounded-2xl bg-primary-fixed flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="storefront">storefront</span>
+</div>
+<h3 class="font-headline font-bold text-2xl text-on-surface mb-3">Shop Maintenance</h3>
+<p class="text-on-surface-variant leading-relaxed">Immaculate floors and crystal-clear windows to showcase your products.</p>
+</div>
+<!-- Card 5 -->
+<div class="group bg-surface-container-lowest p-8 rounded-[2rem] hover:shadow-xl transition-all duration-500 border border-transparent hover:border-outline-variant/10">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-high flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-on-surface-variant text-3xl" data-icon="business_center">business_center</span>
+</div>
+<h3 class="font-headline font-bold text-2xl text-on-surface mb-3">Professional Premises</h3>
+<p class="text-on-surface-variant leading-relaxed">Bespoke solutions for medical clinics, studios, and specialized workspaces.</p>
+</div>
+<!-- Card 6 -->
+<div class="group bg-surface-container-lowest p-8 rounded-[2rem] hover:shadow-xl transition-all duration-500 border border-transparent hover:border-outline-variant/10">
+<div class="w-14 h-14 rounded-2xl bg-error-container flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-on-error-container text-3xl" data-icon="construction">construction</span>
+</div>
+<h3 class="font-headline font-bold text-2xl text-on-surface mb-3">Post-construction</h3>
+<p class="text-on-surface-variant leading-relaxed">Thorough dust removal and move-out deep cleaning for a fresh start.</p>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="px-6 py-12">
+<div class="max-w-7xl mx-auto bg-primary-container rounded-[3rem] p-12 md:p-24 overflow-hidden relative">
+<div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full blur-3xl -mr-32 -mt-32"></div>
+<div class="relative z-10 text-center">
+<h2 class="font-headline text-4xl md:text-6xl font-extrabold text-on-primary-container mb-6">Ready for a Pristine Space?</h2>
+<p class="text-xl text-primary-fixed mb-12 max-w-2xl mx-auto">Join dozens of local businesses who trust Luminous Standard for their daily operations.</p>
+<button class="bg-white text-primary rounded-full px-12 py-5 font-extrabold text-xl shadow-2xl hover:bg-surface-container-lowest transition-all">
+                        Request Your Free Estimate
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-12 pb-24 bg-slate-50 dark:bg-slate-950">
+<div class="max-w-7xl mx-auto px-8 flex flex-col items-center text-center gap-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-blue-600" data-icon="clean_hands">clean_hands</span>
+<span class="font-plus-jakarta font-bold text-slate-900 dark:text-slate-100 text-lg">Luminous Standard</span>
+</div>
+<nav class="flex flex-wrap justify-center gap-x-8 gap-y-2">
+<a class="font-manrope text-sm leading-relaxed text-slate-500 dark:text-slate-400 hover:text-blue-600 transition-colors" href="#">Privacy Policy</a>
+<a class="font-manrope text-sm leading-relaxed text-slate-500 dark:text-slate-400 hover:text-blue-600 transition-colors" href="#">Terms of Service</a>
+<a class="font-manrope text-sm leading-relaxed text-slate-500 dark:text-slate-400 hover:text-blue-600 transition-colors" href="#">FAQ</a>
+<a class="font-manrope text-sm leading-relaxed text-slate-500 dark:text-slate-400 hover:text-blue-600 transition-colors" href="#">Careers</a>
+</nav>
+<p class="font-manrope text-sm leading-relaxed text-slate-500 dark:text-slate-400">© 2024 Luminous Standard. Bespoke Hospitality Cleaning.</p>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(0,0,0,0.05)] rounded-t-3xl border-t border-slate-100 dark:border-slate-800">
+<a class="flex flex-col items-center justify-center bg-blue-50 dark:bg-blue-900/30 text-blue-700 dark:text-blue-200 rounded-xl px-3 py-1 tap-highlight-none active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-manrope text-[10px] font-medium tracking-wide">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1 hover:bg-slate-50 dark:hover:bg-slate-800 tap-highlight-none active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="cleaning_services">cleaning_services</span>
+<span class="font-manrope text-[10px] font-medium tracking-wide">Services</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1 hover:bg-slate-50 dark:hover:bg-slate-800 tap-highlight-none active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="verified">verified</span>
+<span class="font-manrope text-[10px] font-medium tracking-wide">About</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1 hover:bg-slate-50 dark:hover:bg-slate-800 tap-highlight-none active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+<span class="font-manrope text-[10px] font-medium tracking-wide">Contact</span>
+</a>
+</nav>
+</body></html>
